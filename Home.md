@@ -8,6 +8,7 @@ https://github.com/makasahara/graph_population_prefecture/wiki/%E3%83%96%E3%83%A
 
 ### コマンド
 
+https://github.com/makasahara/graph_population_prefecture/wiki/%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89
 
 
 
